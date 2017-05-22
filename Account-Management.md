@@ -1,0 +1,1 @@
+Currently there is no way to change a password or to delete the account. If you want to do this, enable the registration, create a new account and delete the old one direcly from the database.
